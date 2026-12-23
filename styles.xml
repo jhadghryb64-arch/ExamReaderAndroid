@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ExamReader" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1A56DB</item>
+        <item name="colorPrimaryVariant">#1E429F</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#1E429F</item>
+    </style>
+</resources>
